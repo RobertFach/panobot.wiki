@@ -31,7 +31,13 @@ Please go to the [Panobot Thingiverse Page](https://www.thingiverse.com/thing:25
 
 ## Soldering
 - ![Schematic](https://cdn.thingiverse.com/renders/de/fc/3a/ca/ef/adfbbde8b08bb3a4254423ef9f534121_preview_featured.jpg)
-- add a video tutorial
+
+- ![RAW PCB](https://github.com/RobertFach/panobot/blob/master/wiki/images/pcb-front.JPG)
+
+- ![RAW PCB](https://github.com/RobertFach/panobot/blob/master/wiki/images/pcb-complete-1.JPG)
+
+- ![RAW PCB](https://github.com/RobertFach/panobot/blob/master/wiki/images/pcb-complete.JPG)
+
 ## Testing
 # Flashing the firmware
 - add a video howto flash the firmware to the mega using the precompiled hex files from the release section
