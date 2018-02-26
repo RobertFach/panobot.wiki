@@ -11,6 +11,7 @@ Please go to the [Panobot Thingiverse Page](https://www.thingiverse.com/thing:25
   - 2 * [Stepper Motor Nema17- 42BYGH 1.7A](http://s.click.aliexpress.com/e/nIqrjaq)
   - 1 * [Arduino Mega 2560](http://s.click.aliexpress.com/e/N7ema6i)
   - 1 * [LCD 12864 Display Monitor Motherboard Blue Screen Module with Click Encoder](http://s.click.aliexpress.com/e/7YbAI6q)
+  - 1 * 5050 fan for 12V (its also possible to use a 4040 fan for 12V, just print the right front)
   - 2 * [DRV8825 Stepper Motor Driver](http://s.click.aliexpress.com/e/YRvjYJm) for U3,U4
   - 2 * Pin Header Straight Male 2.54mm 1x40Pin for J1,J3,J4,J5,J6,J7,J9,J10,U1
   - Pin Header Straight Female 2.54mm 4*1x08Pin for U3,U4, 4*1x02Pin for U1
