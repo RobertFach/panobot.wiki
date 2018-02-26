@@ -34,9 +34,11 @@ Please go to the [Panobot Thingiverse Page](https://www.thingiverse.com/thing:25
 
 - ![RAW PCB](https://github.com/RobertFach/panobot/blob/master/wiki/images/pcb-front.JPG)
 
-- ![RAW PCB](https://github.com/RobertFach/panobot/blob/master/wiki/images/pcb-complete-1.JPG)
+- ![Complete PCB](https://github.com/RobertFach/panobot/blob/master/wiki/images/pcb-complete-1.JPG)
 
-- ![RAW PCB](https://github.com/RobertFach/panobot/blob/master/wiki/images/pcb-complete.JPG)
+- ![Complete PCB](https://github.com/RobertFach/panobot/blob/master/wiki/images/pcb-complete.JPG)
+
+- ![Complete PCB Backside](https://github.com/RobertFach/panobot/blob/master/wiki/images/pcb-backside-complete.JPG)
 
 ## Testing
 # Flashing the firmware
