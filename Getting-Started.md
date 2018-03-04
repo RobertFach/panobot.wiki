@@ -41,6 +41,9 @@ Please go to the [Panobot Thingiverse Page](https://www.thingiverse.com/thing:25
 
 - ![Complete PCB Backside](https://github.com/RobertFach/panobot/blob/master/wiki/images/pcb-backside-complete.JPG)
 
+## Connecting the steppers
+Find out the stepper phases by using one of these tutorials [1](https://www.linengineering.com/resources/wiring-connections/) or [2](http://42bots.com/tutorials/stepper-motor-wiring-how-to/)
+
 ## Testing
 
 # Flashing the firmware
