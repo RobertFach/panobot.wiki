@@ -42,5 +42,25 @@ Please go to the [Panobot Thingiverse Page](https://www.thingiverse.com/thing:25
 - ![Complete PCB Backside](https://github.com/RobertFach/panobot/blob/master/wiki/images/pcb-backside-complete.JPG)
 
 ## Testing
+
 # Flashing the firmware
-- add a video howto flash the firmware to the mega using the precompiled hex files from the release section
+Choose one of the following methods to upload the firmware:
+## Compile & Upload using PlatformIO
+Choose this if you are already familiar with Arduino Development using Arduino IDE or [PlatformIO](https://platformio.org/) itself or if you want to learn how to do it. Follow the getting started guide on [PlatformIO](https://platformio.org/) Website, or use google to find a getting started guide, e.g., [PlatformIO + Arduino](https://alexbloggt.com/platformio-vorgestellt/). Once you have setup the IDE, clone this [Repository](https://github.com/RobertFach/panobot.git) and compile&upload the code to your Atmega2560.
+
+## Upload using avrdude or Xloader
+On Linux I would recommend to use [AVRDUDE](http://savannah.nongnu.org/projects/avrdude), on Mac or Windows choose [Xloader](http://russemotto.com/xloader/).
+
+### Linux
+- Install AVRDUDE
+- Download the latest stable panobot [firmware](https://github.com/RobertFach/panobot/releases).
+- Use a special command line to flash it... (coming soon)
+
+### Windows/Mac
+- Install [Xloader](http://russemotto.com/xloader/) from the following page.
+- Download the latest stable panobot [firmware](https://github.com/RobertFach/panobot/releases).
+- Connect the Arduino Mega to a free USB Port and start Xloader
+- Follow one of these Guides [Inventables](https://discuss.inventables.com/t/xloader-instructions/31039) or [Youtube](https://www.youtube.com/watch?v=sJp7Z9xCN9c)
+- Note 1: Make sure that you select the correct platform (Atmega 2560) and port (some COM Port).
+- Note 2: I haven't tested it yet under Windows, so please make comments.
+- Note 3: I have absolutely no experience how it will look/work under Mac.
