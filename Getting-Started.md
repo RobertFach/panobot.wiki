@@ -8,27 +8,31 @@ Please go to the [Panobot Thingiverse Page](https://www.thingiverse.com/thing:25
 ## Getting the required parts / bill of materials
 - get a PCB [Panobot PCB](https://cdn.thingiverse.com/renders/3d/e6/5b/84/dc/eb1ea675222604b0aa3785516e7fd4ec_preview_featured.JPG) or create your own based on the [Schematic](https://cdn.thingiverse.com/renders/de/fc/3a/ca/ef/adfbbde8b08bb3a4254423ef9f534121_preview_featured.jpg) 
 - buy also the following parts:
-  - 2 * [Stepper Motor Nema17- 42BYGH 1.7A](http://s.click.aliexpress.com/e/nIqrjaq)
-  - 1 * [Arduino Mega 2560](http://s.click.aliexpress.com/e/N7ema6i)
-  - 1 * [LCD 12864 Display Monitor Motherboard Blue Screen Module with Click Encoder](http://s.click.aliexpress.com/e/7YbAI6q)
-  - 1 * 5050 fan for 12V (its also possible to use a 4040 fan for 12V, just print the right front)
-  - 2 * [DRV8825 Stepper Motor Driver](http://s.click.aliexpress.com/e/YRvjYJm) for U3,U4
-  - 2 * Pin Header Straight Male 2.54mm 1x40Pin for J1,J3,J4,J5,J6,J7,J9,J10,U1
-  - Pin Header Straight Female 2.54mm 4*1x08Pin for U3,U4, 4*1x02Pin for U1
-  - 5 * Pin Header Straight Female 2.54mm 1x08 long legs (Stackable) (+2 if you want to use USB Host Shield)
-  - 1 * Pin Header Straight Female 2.54mm 1x10 long legs (Stackable)
-  - 1 * Pin Header Straight Female 2.54mm 2x18 long legs (Stackable) (+1 if you want to use USB Host Shield) (2x20 is easier to get)
-  - 2 * Electrolyt Condensator 63V/100uF D10.0mm P5.00mm for C1,C2
-  - 1 * Screw Terminal Block 1x02 P5.08mm for J2 (Power Supply)
-  - 2 * Resistor 4.7k for R1,R2
-  - 2 * Resistor 1k for R3,R4
-  - 2 * Resistor 100k for R5,R6
-  - 1 * DC-DC Converter Geekcreit (get from Banggood) for U1
-  - 1 * LTV-827 DIP 8 for U2
-  - 1 * DIP Socket 2x4 W7.62mm
-  - 1 * DO-201AD 60V/5A for D1
-  - 1 * PJ242 Audio Jack 3 2Switches 2.5mm for J8
-  - 6 * Jumper 2Pin for JP1,JP2,JP3,JP4,JP5,JP6 
+
+|  # | Description/Link |
+| -- | ---------------- |
+|  2 | [Stepper Motor Nema17- 42BYGH 1.7A](http://s.click.aliexpress.com/e/nIqrjaq) |
+|  1 | [Arduino Mega 2560](http://s.click.aliexpress.com/e/N7ema6i) |
+|  1 | [LCD 12864 Display Monitor Motherboard Blue Screen Module with Click Encoder](http://s.click.aliexpress.com /e/7YbAI6q) |
+|  1 | 5050 fan for 12V (its also possible to use a 4040 fan for 12V, just print the right front) |
+|  2 | [DRV8825 Stepper Motor Driver](http://s.click.aliexpress.com/e/YRvjYJm) for U3,U4 |
+|  2 | Pin Header Straight Male 2.54mm 1x40Pin for J1,J3,J4,J5,J6,J7,J9,J10,U1 |
+|  4 | Pin Header Straight Female 2.54mm 1x08Pin for U3,U4 |
+|  4 | Pin Header Straight Female 2.54mm 1x02Pin for U1 |
+|  5(+2?) | Pin Header Straight Female 2.54mm 1x08 long legs (Stackable) (+2 if you want to use USB Host Shield) |
+|  1 | Pin Header Straight Female 2.54mm 1x10 long legs (Stackable) |
+|  1(+1?) | Pin Header Straight Female 2.54mm 2x18 long legs (Stackable) (+1 if you want to use USB Host Shield) (2x20 is easier to get) |
+|  2 | Electrolyt Condensator 63V/100uF D10.0mm P5.00mm for C1,C2 |
+|  1 | Screw Terminal Block 1x02 P5.08mm for J2 (Power Supply) |
+|  2 | Resistor 4.7k for R1,R2 |
+|  2 | Resistor 1k for R3,R4 |
+|  2 | Resistor 100k for R5,R6 |
+|  1 | DC-DC Converter Geekcreit (get from Banggood) for U1 |
+|  1 | LTV-827 DIP 8 for U2 |
+|  1 | DIP Socket 2x4 W7.62mm |
+|  1 | DO-201AD 60V/5A for D1 |
+|  1 | PJ242 Audio Jack 3 2Switches 2.5mm for J8 |
+|  6 | Jumper 2Pin for JP1,JP2,JP3,JP4,JP5,JP6 |
 
 ## Soldering
 - ![Schematic](https://cdn.thingiverse.com/renders/de/fc/3a/ca/ef/adfbbde8b08bb3a4254423ef9f534121_preview_featured.jpg)
