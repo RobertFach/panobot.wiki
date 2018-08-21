@@ -17,4 +17,6 @@
 1. a) Add images or stacks to pto: pto_gen *.<tif|hdr> -s3 -o pano.pto
    b) find -name IMG\*.tif -print | sort | xargs -n3 sh -c 'echo $1' | xargs pto_gen {} -o pano.pto
 2. PreAlign Images according to pitch and yaw of bot: pto_var --set="p=floor(i/16)*4,y=(i%16)*3" pano.pto
-3. Freeze unconnected images: geocpset -o pano_var_set.pto pano_var.pto
+3. Freeze unconnected images: 
+   * geocpset -o pano_var_set.pto pano_var.pto
+   * http://hugin.sourceforge.net/docs/manual/Geocpset.html
