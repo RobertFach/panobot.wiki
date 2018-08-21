@@ -1,5 +1,7 @@
 # Tools used
 * Darktable for raw processing
+  * sudo add-apt-repository ppa:pmjdebruijn/darktable-release
+  * sudo apt-get update
 * Hugin for Stitching
 * Gimp/Darktable for final post processing
 
